@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Engineering portfolio featuring CFD, CAD, and engineering projects.">
+  <title>Keenan Yiptong-Portfolio</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="top">
+    <div class="contact">
+      <a href="mailto:keenan.yiptong@gmail.com">email</a>
+      <a href="resume.pdf" target="_blank" rel="noopener">resume</a>
+      <a href="https://www.linkedin.com/in/keenan-yiptong-40507223a/" target="_blank" rel="noopener">linkedin</a>
+    </div>
+  </header>
+
+  <main>
+    <h1>Keenan Yiptong: Portolio</h1>
+    <p class="intro">I’m Keenan Yiptong, I graduated from the University of Ottawa in April 2026 with a Bachelor’s degree in Mechanical Engineering. During my studies I developed an interest in CFD and computational modelling for heat transfer. Originally, this stemmed from an interest in Formula 1 and watching YouTube videos about the various aerodynamics devices and how they interact with each other to optimize the vehicle dynamics but that expanded to the aerospace industry and turbomachinery. The electives I took (Introduction to Computational Fluid Dynamics, Aerodynamics, and Introduction to Composite Materials) were all taken with the hope that they would improve my chances of getting into the Aerospace or Computational field.
+</p>
+
+    <section class="project">
+      <h2>CFD Analysis of NACA 0009 Airfoil</h2>
+      <div class="gallery" data-gallery>
+        <button class="arrow prev" aria-label="Previous image">❮</button>
+        <img src="assets/NACA1.png" alt="Placeholder image for CFD project">
+        <button class="arrow next" aria-label="Next image">❯</button>
+        <div class="count"></div>
+      </div>
+      <p>I developed a two-dimensional compressible finite-volume Euler equation solver for a NACA 0009 profiled airfoil in C++. I created a structured O-grid mesh using Gmsh then used a Local Lax-Friedrichs flux with explicit time marching to compute the pressure fields and lift coefficients between a range of angle of attacks where stall occurs. The time step was determined using the CFL number and determining when numerical instability occurs. As well, I ran both grid and numerical convergence studies to separate numerical error from errors in the physics. I compared my resulting lift curve with published NACA wind tunnel data sets and found a difference of 7.70% between the stall angles. Beyond the stall angles my solver is not accurate because it runs off the assumption of inviscid flow which won’t have a boundary layer that separates. I visualized the results using ParaView through a vtk output.
+</p>
+    </section>
+
+    <section class="project">
+      <h2>Capstone Project: Counter Drone Turret</h2>
+      <div class="gallery" data-gallery>
+        <button class="arrow prev" aria-label="Previous image">❮</button>
+        <img src="assets/cad-1.svg" alt="Placeholder image for CAD project">
+        <button class="arrow next" aria-label="Next image">❯</button>
+        <div class="count"></div>
+      </div>
+      <p>This project was focused on the design, analysis, and optimization of a UAV mounted counter-drone turret for ING Robotic Aviation. This project addresses the advanced remote controlled defence measures that are needed currently and in the future. Noteworthy characteristics of the turret include a gimbal system which allows the turret to pan and tilt across a range of angles, a recoil suppression system which reduces the shock load of the firearm, and mounts that are durable yet lightweight.</p>
+
+          <p>The full design process was used to create this project. From an initial literature review researching potential ideas and existing solutions that could be implemented to conceptualizing a solution then modelling it in SolidWorks. Based on the initial model, the expected forces were determined. Then an analysis was performed to determine the failure methods and stresses on each component. To achieve the wanted safety factor, a MATLAB program was integrated into the SolidWorks assembly where the analysis calculations were iterated on reducing a key dimension of each component until the safety factor was met. To verify the results FEA using Altair Inspire. Each part was designed keeping manufacturing processes in mind. A BOM was also created.</p>
+
+          <p>Design specifications and internals cannot be displayed because they are protected by an NDA.</p>
+</p>
+    </section>
+
+    <section class="project">
+      <h2>Computational Analysis of Waves in Shoaling Regions</h2>
+      <div class="gallery" data-gallery>
+        <button class="arrow prev" aria-label="Previous image">❮</button>
+        <img src="assets/thermal-1.svg" alt="Placeholder image for thermal analysis project">
+        <button class="arrow next" aria-label="Next image">❯</button>
+        <div class="count"></div>
+      </div>
+      <p>This project investigates the effect of a submerged shoaling region near the coast of an ocean on a wave in a 2 km by 1 km section of ocean. A finite volume method along with the local Lax-Friedrichs scheme and Explicit Euler time marching were used to discretize the 2D Shallow Water equations to simulate how the wave changes with time. Different shoaling heights and slopes were tested to compare the effects on the wave speed and amplitude. The results showed that the wave speed after hitting the shoaling region decreases the steeper the slope. </p>
+    </section>
+
+    <section class="project">
+      <h2>Flow Painting Assist</h2>
+      <div class="gallery" data-gallery>
+        <button class="arrow prev" aria-label="Previous image">❮</button>
+        <img src="assets/flow-1.svg" alt="Placeholder image for fluid flow project">
+        <button class="arrow next" aria-label="Next image">❯</button>
+        <div class="count"></div>
+      </div>
+      <p>In a second year design project our group was tasked with creating a flow painting assist for a client with cerebral palsy that only has mobility in her right wrist. Through several meetings with the client, we determined the user needs that had to be addressed. From there we turned those user needs into quantifiable specifications that the design for the painting assist can be based on. After iterating through several prototypes we decided on the double frame design, each one rotating around an axis perpendicular to each other allowing tilt in 360 degrees allowing the paint to flow over the entire canvas. To power the rotation, two stepper motors were used which were controlled by a joystick that sent the input into an arduino. 
+
+          <p>The main construction of the painting assist is from laser cut 1/8th inch MDF and Plexiglass as well as 3D printed motor mounts and bearing housings. This project won UOttawa’s Fall 2023 Design Day in the accessibility category.</p>
+</p>
+    </section>
+
+    <section class="plain-section">
+      <h2>Technical Skills</h2>
+      <p><strong>CAD:</strong> SolidWorks</p>
+      <p><strong>Programming & analysis:</strong> MATLAB, Python, Excel, C++.</p>
+    </section>
+
+    <section class="plain-section">
+      <h2>Education</h2>
+      <p><strong>Bachelor of Applied Science - Mechanical Engineering</strong> — University of Ottawa, 2022-2026</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Last updated: <span id="updated">2026</span> · <a href="mailto:keenan.yiptong@egmail.com">Contact</a></p>
+  </footer>
+</body>
+</html>

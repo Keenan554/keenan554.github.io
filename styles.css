@@ -1,0 +1,93 @@
+/* Minimal, content-first portfolio inspired by the reference site. */
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: #ffff;
+  color: #111;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 15px;
+  line-height: 1.5;
+}
+.top, main, footer {
+  width: min(900px, calc(100% - 40px));
+  margin: 0 auto;
+}
+.top { padding-top: 18px; }
+.contact {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 17px;
+  font-size: 24px;
+  justify-content: flex-end
+}
+a { color: #174ea6; text-decoration: underline; }
+a:hover { color: #0b3274; }
+h1 {
+  font-size: 28px;
+  font-weight: 600;
+  margin: 28px 0 8px;
+}
+.intro { margin: 0 0 28px; max-width: 760px; }
+.project { margin: 0 0 32px; }
+.project h2, .plain-section h2 {
+  font-size: 21px;
+  font-weight: 600;
+  margin: 0 0 10px;
+}
+.project p { margin: 10px 0 0; max-width: 850px; }
+.gallery {
+  position: relative;
+  width: 100%;
+  max-width: 820px;
+  height: 360px;
+  background: #f3f3f3;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+.gallery img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+.arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  border: 0;
+  border-radius: 2px;
+  padding: 8px 11px;
+  background: rgba(255,255,255,.88);
+  color: #111;
+  cursor: pointer;
+  font-size: 17px;
+}
+.arrow:hover { background: #fff; }
+.prev { left: 8px; }
+.next { right: 8px; }
+.count {
+  position: absolute;
+  bottom: 8px;
+  right: 10px;
+  padding: 2px 6px;
+  background: rgba(255,255,255,.85);
+  color: #333;
+  font-size: 11px;
+}
+.plain-section { margin: 38px 0 0; }
+.plain-section p { margin: 5px 0; }
+footer {
+  border-top: 1px solid #ddd;
+  margin-top: 42px;
+  padding: 14px 0 28px;
+  color: #555;
+  font-size: 12px;
+}
+@media (max-width: 600px) {
+  .gallery { height: 245px; }
+  h1 { font-size: 24px; }
+  .project h2, .plain-section h2 { font-size: 19px; }
+}
